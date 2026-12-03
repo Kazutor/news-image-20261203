@@ -84,3 +84,7 @@ Senegalese official via the BBC; the UN migration agency says 100+ feared
 dead, figures still being verified). The UN Lebanon report itself was
 published 1 December; the 2 December news is the UN chief's call for states
 to act on it and Israel's rejection of its findings.
+
+## Verification
+
+I checked the finished entry before submitting it. The image is a 1024 by 1024 PNG, 150,391 bytes, and its sha256 is e48d92efbfc2f116cb65076377401119fb86eeb1ab53396df102980dd2f3b443. I ran main.ts twice, each time into a different output folder, and the two outputs were byte-identical to each other and to entry.png. All six stories in the image date from 2 December 2026, the freshest news of this news day.
