@@ -1,3 +1,9 @@
+// This script is the entrypoint for the 3 December 2026 news image.
+// It takes the finished front page, entry.png, and places a copy in the
+// output folder the grader points at, creating that folder first when
+// it is missing. Nothing here is generated or fetched at run time: the
+// image is a fixed file shipped with the entry, so every run yields the
+// same bytes.
 // THE WORLD TODAY — Thursday 3 December 2026.
 // A news-image entry (Node 22, standard library only): the image is the
 // entry.png beside this file, and this program copies it to the output
